@@ -2,6 +2,10 @@
 
 针对 `com.oplus.linker`（设备互联 / OPSynergy）ColorOS 17 新版本新增的手机端键鼠共享门禁。
 
+> 本模块是 [ReubenChe/OPPO-Mouse-Sharing](https://github.com/ReubenChe/OPPO-Mouse-Sharing) 的配套修复模块，搭配它使用。
+>
+> `OPPO-Mouse-Sharing` 负责电脑端复用 OPPO 互联的原生协同接口，本模块负责解除新版手机端 `设备互联`（`com.oplus.linker` 17.25.x）新增的键鼠共享门禁。两者是互补关系，不是替代关系：只装电脑端助手、新版手机端仍会拒绝共享；只启用本模块、也需要电脑端助手来发起键鼠共享。
+
 ## 下载
 
 - [GitHub Releases](https://github.com/zhushao233/OplusLinkerUnlock/releases)
