@@ -2,6 +2,11 @@
 
 针对 `com.oplus.linker`（设备互联 / OPSynergy）ColorOS 17 新版本新增的手机端键鼠共享门禁。
 
+## 下载
+
+- [GitHub Releases](https://github.com/zhushao233/OplusLinkerUnlock/releases)
+- [仓库源码](https://github.com/zhushao233/OplusLinkerUnlock)
+
 ## 结论
 
 对比 `17.7.30`（可用）与 `17.25.6`（手机更新后版本）：
